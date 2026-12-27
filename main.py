@@ -17,4 +17,3 @@ def check_volume(history, today, threshold=0.2):
     return volume_change > threshold
 
 print(check_missing(data))
-print("Temporary debug message")
