@@ -1,3 +1,3 @@
 # Data Quality Project
 
-Система обнаружения статистических аномалий.
+Banking data quality monitoring.
