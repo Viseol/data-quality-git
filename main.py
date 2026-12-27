@@ -16,4 +16,8 @@ def check_volume(history, today, threshold=0.2):
     volume_change = abs(today - average_volume) / average_volume
     return volume_change > threshold
 
+
+def check_negative(data):
+    pass
+
 print(check_missing(data))
