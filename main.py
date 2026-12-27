@@ -19,5 +19,7 @@ def check_volume(history, today, threshold=0.2):
 
 def check_negative(data):
     pass
+def my_new_function(data):
+    pass
 
 print(check_missing(data))
