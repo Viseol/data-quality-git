@@ -4,4 +4,7 @@ def check_missing(data):
 
 data = [100, 200, None, 300, None]
 
+def check_duplicates(data):
+    return len(data) - len(set(data))
+
 print(check_missing(data))
